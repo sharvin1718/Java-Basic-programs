@@ -1,0 +1,15 @@
+class test1 
+{
+	public static void main(String[] args) 
+	{
+		short a= 100;
+		int res1=a;;
+		double res2=res1;
+		
+		System.out.println("short:"+a);
+		System.out.println("int:"+res1);
+		System.out.println("double:"+res2);
+		
+		
+	}
+}
